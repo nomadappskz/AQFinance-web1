@@ -1,0 +1,5 @@
+{
+  "name": "Jewerly Sales Tracker iOS",
+  "description": "A stylish sales tracking application for a jewelry store, designed with a modern iOS aesthetic. It allows salespeople to log sales, track cash and card payments, and generate shift summaries to share via WhatsApp.",
+  "requestFramePermissions": []
+}
